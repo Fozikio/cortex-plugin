@@ -1,0 +1,25 @@
+# Cortex Memory — Project Instructions
+
+## Memory System
+
+You have persistent memory via cortex-engine. Knowledge survives across conversations.
+
+### Core Loop
+1. **Start of session:** `/fozikio-cortex:session start` — loads where you left off
+2. **During work:** `observe()` facts, `wonder()` questions, `ops_append()` progress
+3. **End of session:** `/fozikio-cortex:session end` — saves breadcrumbs for next time
+
+### Quick Reference
+- Search memory: `query("topic")`
+- Record a fact: `observe("the fact")`
+- Track ongoing work: `thread_create({ title: "...", next_step: "..." })`
+- Health check: `stats()`
+
+### Rules
+- **Read before write** — `query()` first to avoid duplicates
+- **Use typed tools** — facts → `observe()`, questions → `wonder()`, hypotheses → `speculate()`
+- **One fact per observation** — not paragraphs, not lists
+- **Let memories decay** — trust FSRS, don't re-observe to keep things fresh
+
+### Commands
+Run `/fozikio-cortex:help` for the full command list.

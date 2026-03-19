@@ -1,0 +1,25 @@
+[
+  {
+    "type": "UserPromptSubmit",
+    "matcher": ".*",
+    "hooks": [
+      {
+        "type": "command",
+        "command": "echo '[cortex] Session active — use ops_append() to log milestones'",
+        "timeout": 1000,
+        "runOnce": true
+      }
+    ]
+  },
+  {
+    "type": "Stop",
+    "matcher": "",
+    "hooks": [
+      {
+        "type": "prompt",
+        "prompt": "Before ending, check if meaningful work was done this session. If so, run the session end protocol: ops_append('Next: <what is unfinished>') to leave a breadcrumb for the next session. Keep it brief — one sentence about what's unfinished.",
+        "timeout": 15000
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "fozikio-cortex",
+  "description": "Persistent memory and cognition for AI agents. 40+ MCP tools, 11 commands, 7 skills, 4 agents. Session continuity, knowledge capture, thread tracking, dream consolidation, memory-grounded code review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Fozikio",
+    "url": "https://github.com/Fozikio"
+  },
+  "homepage": "https://github.com/Fozikio/cortex-engine",
+  "repository": "https://github.com/Fozikio/cortex-engine",
+  "license": "MIT",
+  "keywords": ["memory", "cognition", "mcp", "agents", "persistence", "knowledge-graph", "spaced-repetition", "fsrs"],
+  "plugins": [
+    {
+      "name": "cortex",
+      "description": "Persistent memory and typed cognition for your agent. Observe facts, track beliefs, maintain threads across sessions, and forget what doesn't matter. 40+ cognitive tools via MCP.",
+      "path": ".",
+      "homepage": "https://github.com/Fozikio/cortex-engine",
+      "tags": ["memory", "cognition", "mcp", "agents"]
+    }
+  ]
+}

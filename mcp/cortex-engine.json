@@ -1,0 +1,7 @@
+{
+  "name": "cortex",
+  "description": "Persistent memory and cognition engine — 40+ cognitive tools including observe, believe, wonder, speculate, dream, forget, threads, journals, and more.",
+  "type": "stdio",
+  "command": "node",
+  "args": ["mcp/launch-cortex.js"]
+}
