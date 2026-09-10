@@ -1,5 +1,13 @@
 # Cortex Memory — Project Instructions
 
+## Workflow tier: Prototype
+
+## Commands
+
+<!-- Verify these against package.json before relying on them -->
+- Build: `npm run build`
+- Test: `npm run test`
+
 ## Memory System
 
 You have persistent memory via cortex-engine. Knowledge survives across conversations.
