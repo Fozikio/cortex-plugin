@@ -1,5 +1,8 @@
 # fozikio-cortex
 
+> **This repository is archived.** It is the Claude Code plugin for [cortex-engine](https://github.com/Fozikio/cortex-engine), which is finished. Claude Code now has its own memory, so try that first.
+
+
 Persistent memory and cognition plugin for Claude Code. Give your agent memory that survives across conversations.
 
 Built on [cortex-engine](https://github.com/Fozikio/cortex-engine) (MIT).
